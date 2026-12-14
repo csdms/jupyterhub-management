@@ -1,7 +1,7 @@
 # A conda environment for the EarthscapeHub CSDMS kernel.
 #
 # Usage:
-#   $ sudo -E mamba env create --file csdms.yaml
+#   $ sudo -E conda env create --file csdms.yaml
 #   $ source activate csdms
 
 name: csdms
@@ -19,8 +19,7 @@ dependencies:
   - imageio
   - imageio-ffmpeg
   - ipykernel
-  - jupyter
-  - landlab >=2.10
+#  - landlab >=2.10
   - matplotlib
   - netcdf4
   - numba
@@ -55,6 +54,7 @@ dependencies:
   - xesmf
   - windrose
   - pip:
+    - landlab >=2.11
     - meanderpy
     - git+https://github.com/csdms/bmi-example-python.git
     - git+https://github.com/pymt-lab/pymt_wavewatch3.git
